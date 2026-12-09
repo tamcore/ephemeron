@@ -69,8 +69,8 @@ func TestRunServers_DrainsInFlightRequestsOnShutdown(t *testing.T) {
 
 	// runServers must not return while a request is still in flight.
 	select {
-	case <-runDone:
-		t.Fatal("runServers returned before in-flight request completed")
+	case err := <-runDone:
+		t.Fatalf("runServers returned before in-flight request completed: %v", err)
 	case <-time.After(200 * time.Millisecond):
 	}
 
