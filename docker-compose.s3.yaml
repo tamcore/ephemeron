@@ -15,7 +15,7 @@ services:
       retries: 10
 
   minio-init:
-    image: cgr.dev/chainguard/minio-client:latest-dev@sha256:c90807a9980c5e12ade4a73c332dcc3849848cdfe8f81aaff6187e7807251ae6
+    image: cgr.dev/chainguard/minio-client:latest-dev@sha256:2515f1b1fddecc2d317d4c23b745f264e0dfe8e8b10599189b318fbef57f5523
     depends_on:
       minio:
         condition: service_healthy
