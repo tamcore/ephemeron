@@ -76,7 +76,7 @@ KO = $(LOCALBIN)/ko-$(KO_VERSION)
 GOLANGCI_LINT_VERSION ?= v2.16.0
 
 # renovate: datasource=github-releases depName=ko-build/ko
-KO_VERSION ?= v0.19.1
+KO_VERSION ?= v0.19.2
 
 .PHONY: golangci-lint
 golangci-lint: $(GOLANGCI_LINT) ## Download golangci-lint locally if necessary.
