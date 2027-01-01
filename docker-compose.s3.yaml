@@ -2,7 +2,7 @@ name: ephemeron-s3
 
 services:
   minio:
-    image: cgr.dev/chainguard/minio:latest@sha256:b76ffa2ab2e8ce1e2616995370c6c512c8acca40643f3c4240be6b1a67ae504c
+    image: cgr.dev/chainguard/minio:latest@sha256:474964d16792c39330e2c0abbf52ed515c3e4ac0fcdec977705ee1eae4e63e60
     command: ["server", "/data"]
     # Default credentials are fine here: this stack is local/CI-only.
     environment:
